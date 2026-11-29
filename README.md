@@ -1,39 +1,21 @@
-<p align="center">
-    <img src="https://raw.githubusercontent.com/jagenjo/webglstudio.js/master/press/images/logo.png" alt="WebGLStudio">
-</p>
+# 营造 Yingzao
 
-# WEBGLSTUDIO HAS BEEN ABANDONED, IT MIGRATED TO [ONEDIT.ORG](https://onedit.org)
+> WebGLStudio.js：浏览器全功能 3D 图形编辑器，场景编辑、节点图、脚本编码一体，Web 3D 编辑器的早期完整实现。
 
-# WebGLStudio.js
+本仓是 [jagenjo/webglstudio.js](https://github.com/jagenjo/webglstudio.js) 的社区保存性分叉（community preservation fork），定位为**老仓兼容维护**：底层更新、不重写、接口冻结，保上游分支可落。
 
-WebGLStudio.js is an open-source, browser-based 3D graphics suite. You can edit scenes and materials, design effects and shaders, code behaviours, and share your work - all within a browser using standard web technologies.
+## 这是什么
 
-Some important WebGLStudio.js features:
+- **原版完整保留**：原项目代码与历史原样保存，原版 README 见 [`docs/README-upstream*`](./docs/)。
+- **许可原样保留**：MIT，见 [LICENSE](./LICENSE) 与 [NOTICE](./NOTICE)。
+- **致谢**：原项目作者与贡献者名单见 [ACKNOWLEDGMENTS.md](./ACKNOWLEDGMENTS.md)。
+- 上游仓库已归档（archived）。本仓为社区保存性分叉，不做上游邀约。
 
- * A full 3D graphics engine ([LiteScene.js](https://github.com/jagenjo/litescene.js)) that supports multiple lights, shadowmaps, realtime reflections, custom materials, postFX, skinning, animation, and much more.
- * An easily extended, component-based system for controlling the rendering pipeline and interaction event hooks 
- * An easy to use, what you see is what you get (WYSIWYG) editor that provides a single interface for all coding, graph compositing and timeline features.
- * A graph editor for controlling behaviours, shaders and post-processing effects, using [LiteGraph.js](https://github.com/jagenjo/litegraph.js).
- * Supports the [LiteFileSystem.js](https://github.com/jagenjo/litefilesystem.js), a virtual file system that allows drag-and-drop storage of resources on the web, with configurable quotas, users and shared folders.
- * Export and share your work by sending a single link.
+## 为什么保存它
 
-For more information, visit http://webglstudio.org
+3D编辑器在传统软件与 AI 系统转换过程中具有高价值：作为架构标本、兼容性基座与训练场素材持续可用。上游若复活，本仓按既定承诺体面归还并指向继任。
 
-![Interface](press/images/interface.jpg "Interface")
+## 上游
 
-Features missing:
-* Mesh editing, you cannot select faces and move them
-* Support for FBX, it has some sort of support but not fully functional
-* Physics
-
-
-Installing
-----------
-
-To install WebGLStudio.js, copy the editor files to your server, then install [LiteFileSystem.js](https://github.com/jagenjo/litefilesystem.js) into a `fileserver/` folder within the `editor/` directory. 
-LiteFileSystem is a library that handles remote file storage. For more information, see the `/INSTALL.md` file and the [LiteFileSystem.js](https://github.com/jagenjo/litefilesystem.js) documentation.
-
-Feedback
---------
-
-Send all feedback to javi.agenjo@gmail.com
+- 原项目：https://github.com/jagenjo/webglstudio.js
+- 本分叉仅做保存与兼容维护，欢迎在上游继续参与贡献。

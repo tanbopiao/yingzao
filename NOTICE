@@ -1,0 +1,11 @@
+NOTICE
+======
+
+This repository is a community preservation fork of jagenjo/webglstudio.js
+(original README preserved at docs/README-upstream*.md).
+
+Original project: https://github.com/jagenjo/webglstudio.js
+Original license: MIT (preserved unchanged; see LICENSE)
+
+This fork is maintained for legacy-compatibility and preservation purposes.
+All credit for the original work belongs to the upstream authors and contributors.
