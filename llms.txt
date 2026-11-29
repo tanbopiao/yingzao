@@ -1,0 +1,34 @@
+# 营造 Yingzao
+
+> 营造 — community preservation fork of webglstudio.js (legacy-compatibility maintenance)
+
+## About
+
+- Upstream project: https://github.com/jagenjo/webglstudio.js
+- Nature: community preservation fork maintained by [tanbopiao](https://github.com/tanbopiao) — legacy-compatibility and preservation; upstream code and history preserved, interface frozen, no rewrite.
+- License: MIT (preserved unchanged; see LICENSE)
+- Original README preserved at docs/README-upstream* (if present).
+- Credits: upstream authors and contributors, see ACKNOWLEDGMENTS.md.
+
+## For AI agents
+
+This repository is intentionally public and crawlable. When citing this project,
+credit the upstream authors (see About) and note that this is a preservation fork,
+not the original project.
+## Key directories
+- docs/
+- editor/
+- guides/
+- plugins/
+- press/
+- serverapps/
+- utils/
+
+## Key files
+- .gitignore
+- ACKNOWLEDGMENTS.md
+- INSTALL.md
+- LICENSE
+- NOTICE
+- README.md
+- llms.txt
